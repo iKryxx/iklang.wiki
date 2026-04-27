@@ -51,7 +51,6 @@ Pops two elements off the stack, compares them and pushes 1 if they are equal, 0
 2 2 =
 2 0 =
 0 2 =
-/
 ; stack = [1, 0, 0]
 ```
 
@@ -61,7 +60,6 @@ Pops two elements off the stack, compares them and pushes 1 if the first is grea
 2 2 >
 2 0 >
 0 2 >
-/
 ; stack = [0, 1, 0]
 ```
 
@@ -71,8 +69,8 @@ Pops two elements off the stack, compares them and pushes 1 if the first is grea
 2 2 >=
 2 0 >=
 0 2 >=
-/
 ; stack = [1, 1, 0]
+```
 
 ### `OP_LESS`
 Pops two elements off the stack, compares them and pushes 1 if the first is less than the second, 0 if otherwise:
@@ -80,7 +78,6 @@ Pops two elements off the stack, compares them and pushes 1 if the first is less
 2 2 <
 2 0 <
 0 2 <
-/
 ; stack = [0, 0, 1]
 ```
 
@@ -90,7 +87,6 @@ Pops two elements off the stack, compares them and pushes 1 if the first is less
 2 2 <=
 2 0 <=
 0 2 <=
-/
 ; stack = [1, 0, 1]
 ```
 
@@ -99,7 +95,6 @@ Pops one elements off the stack, compares it to zero and pushes 1 if it's equal,
 ```
 2 !
 0 !
-/
 ; stack = [0, 1]
 ```
 
@@ -109,7 +104,6 @@ Pops two elements off the stack, compares them and pushes 1 if the first is not 
 2 2 !=
 2 0 !=
 0 2 !=
-/
 ; stack = [0, 1, 1]
 ```
 
