@@ -124,3 +124,20 @@ Pops one item off the stack and pushes it back twice:
 1 dup
 ; stack = [1, 1]
 ```
+
+### `OP_IF`, `OP_ELSE`, `OP_END`
+Executes a block if the item on the top of the stack is non-zero and jumps to the next `OP_ELSE` or `OP_END` operator if otherwise.
+```
+1 1 =
+if
+    1
+end
+
+1 2 =
+if
+    2
+else
+    3
+end
+; stack = [1, 3]
+```
